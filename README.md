@@ -30,22 +30,22 @@
 
 <table>
 <tr><th align="left">Project</th><th align="left">What it is</th><th align="left">Result or status</th></tr>
-<tr><td><b><a href="https://github.com/mahmoudabdalhamid10-alt/sindbad">Sindbad</a></b><br/><sub><a href="https://sindbad.onrender.com">live demo</a></sub></td>
+<tr><td><b>Sindbad</b><br/><sub><a href="https://sindbad.onrender.com">live demo</a></sub></td>
 <td>Arabic/English B2B marketplace on FastAPI and Postgres, with an admin dashboard and a hybrid recommender (TF-IDF content, item-item CF, SVD, popularity fallback for new users).</td>
 <td>HitRate@10 0.758 vs 0.205 for popularity, measured on synthetic buyers (stated in the README). 26 tests.</td></tr>
 <tr><td><b><a href="https://github.com/mahmoudabdalhamid10-alt/plant-doctor">Plant Doctor</a></b><br/><sub><a href="https://mahmoudabdalhamid10-alt.github.io/plant-doctor/">live demo</a></sub></td>
 <td>Leaf photo to disease and treatment advice in Arabic. The model runs in the browser (ONNX), so photos never leave the device.</td>
 <td>97.9% accuracy on the PlantVillage test split, 15.7% on real field photos (PlantDoc). Both numbers are in the README.</td></tr>
-<tr><td><b><a href="https://github.com/mahmoudabdalhamid10-alt/masreyyat">Masreyyat</a></b></td>
+<tr><td><b>Masreyyat</b></td>
 <td>Egyptian Arabic sentiment baseline (character n-gram TF-IDF and logistic regression), stress-tested on Egyptian-dialect tweets.</td>
 <td>94.4% in-domain, 54.0% accuracy on Egyptian tweets. The gap is the point of the project.</td></tr>
-<tr><td><b><a href="https://github.com/mahmoudabdalhamid10-alt/egypt-open-data-api">Egypt Open Data API</a></b><br/><sub><a href="https://egypt-open-data-api.onrender.com/">live API</a></sub></td>
+<tr><td><b>Egypt Open Data API</b><br/><sub><a href="https://egypt-open-data-api.onrender.com/">live API</a></sub></td>
 <td>JSON API for official fuel prices, EGP reference rates and World Bank series. Every response names its source and licence.</td>
 <td>Live on Render, OpenAPI docs at /docs.</td></tr>
-<tr><td><b><a href="https://github.com/mahmoudabdalhamid10-alt/telco-churn-pipeline">telco-churn-pipeline</a></b></td>
+<tr><td><b>telco-churn-pipeline</b></td>
 <td>Churn prediction on the IBM Telco data: leakage-safe sklearn pipeline, calibrated probabilities, cost-based decision threshold, test set used once.</td>
 <td>Test ROC-AUC 0.849.</td></tr>
-<tr><td><b><a href="https://github.com/mahmoudabdalhamid10-alt/timeseries-benchmark">timeseries-benchmark</a></b></td>
+<tr><td><b>timeseries-benchmark</b></td>
 <td>Time-series classification and clustering on five UCR datasets: Euclidean vs DTW 1-NN vs a ROCKET-style classifier written from scratch.</td>
 <td>Reproducible, with tests and raw result tables.</td></tr>
 </table>
@@ -55,7 +55,7 @@
 <ul>
 <li><b><a href="https://github.com/mahmoudabdalhamid10-alt/muzakkir">Muzakkir</a></b> (<a href="https://mahmoudabdalhamid10-alt.github.io/muzakkir/">live</a>) and <b><a href="https://github.com/mahmoudabdalhamid10-alt/medu-neter">Medu Neter</a></b> (<a href="https://mahmoudabdalhamid10-alt.github.io/medu-neter/">live</a>): a browser-only AI study companion, and an English-to-hieroglyphs typewriter.</li>
 <li><b><a href="https://github.com/mahmoudabdalhamid10-alt/polite-scraper">polite-scraper</a></b> (<a href="https://polite-scraper.onrender.com/">live</a>): a web scraper that obeys robots.txt and rate limits.</li>
-<li>Team and challenge projects: <a href="https://github.com/mahmoudabdalhamid10-alt/ReproCare360">ReproCare360</a> (privacy-first health education app), <a href="https://github.com/mahmoudabdalhamid10-alt/Food-Nutrition-Classification">Food-Nutrition-Classification</a> (collaborative ML comparison), <a href="https://github.com/mahmoudabdalhamid10-alt/amun">Amun</a> and <a href="https://github.com/mahmoudabdalhamid10-alt/horus-game">HORUS</a> (NASA Space Apps mission design tools), <a href="https://github.com/mahmoudabdalhamid10-alt/heart-disease-prediction">heart-disease-prediction</a>.</li>
+<li>Team and challenge projects: ReproCare360 (privacy-first health education app), Food-Nutrition-Classification (collaborative ML comparison), <a href="https://github.com/mahmoudabdalhamid10-alt/amun">Amun</a> and HORUS (NASA Space Apps mission design tools), heart-disease-prediction.</li>
 </ul>
 
 <h2>Open-source contributions</h2>
