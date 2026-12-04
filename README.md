@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/f064269a-8d63-4403-b04a-b02cfec1fd39" width="100%" alt="Mahmoud Abdel Hamid — AI and Data Science student, Egypt" />
+<img src="https://github.com/user-attachments/assets/74cc4fc8-1248-48b6-a38e-7cf1a69554a5" width="100%" alt="Mahmoud Abdel Hamid — AI and Data Science student, Egypt" />
 
 **AI & Data Science student, Egypt.** I build ML that runs outside the notebook, and I publish the weak numbers next to the good ones.
 
