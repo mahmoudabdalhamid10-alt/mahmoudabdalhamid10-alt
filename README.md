@@ -1,6 +1,6 @@
-<img src="https://github.com/user-attachments/assets/8dbbc5fd-cd53-42d3-8b97-793e216df547" width="100%" />
+<img src="https://github.com/user-attachments/assets/a990f5d0-4228-483b-8980-755cd336b97b" width="100%" alt="Mahmoud Abdel Hamid — AI and Data Science student, Egypt" />
 
-**AI & Data Science student, Egypt.** I build machine learning that ships, and I publish the weak numbers next to the good ones.
+**AI & Data Science student, Egypt.** I build ML that runs outside the notebook, and I publish the weak numbers next to the good ones.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/mahmoud-abdel-hamid-513363406/"><img src="https://img.shields.io/badge/LinkedIn-1c1410?style=for-the-badge&logo=linkedin&logoColor=fb923c" alt="LinkedIn" /></a>
@@ -8,75 +8,70 @@
   <a href="https://github.com/mahmoudabdalhamid10-alt"><img src="https://img.shields.io/badge/GitHub-1c1410?style=for-the-badge&logo=github&logoColor=fb923c" alt="GitHub" /></a>
 </p>
 
-## About
-
-```bash
-mahmoud@github:~$ cat about.txt
-
-name         : "Mahmoud Abdel Hamid"
-role         : "AI & Data Science student"
-country      : "Egypt"
-focus        : "Machine learning, Arabic NLP, recommender systems"
-shipped      : "Sindbad, Plant Doctor, Masreyyat, Egypt Open Data API"
-open-source  : "category_encoders #574 (merged), tslearn #840 (open)"
-stack        : "Python, scikit-learn, FastAPI, Postgres, JavaScript"
-habit        : "Publish the weak numbers next to the good ones."
-
-mission:
-  Turn raw data into working ML products, with results I can defend.
-
-mahmoud@github:~$ ls projects/
-sindbad/  plant-doctor/  masreyyat/  egypt-open-data-api/  telco-churn-pipeline/  timeseries-benchmark/
-
-mahmoud@github:~$ _
-```
-
 ## Selected work
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<b>Sindbad</b> &nbsp;<sub>·&nbsp;<a href="https://sindbad.onrender.com">live</a></sub><br/>
-<sub>Arabic/English B2B marketplace on FastAPI and Postgres, admin dashboard, hybrid recommender: TF-IDF, item-item CF, SVD, popularity fallback for new users.</sub><br/>
-<code>HitRate@10 0.758</code> <sub>vs 0.205 for popularity, on synthetic buyers</sub>
+<td width="33%" valign="top">
+<a href="https://sindbad.onrender.com"><img src="https://github.com/user-attachments/assets/34f98a32-a0f1-41d7-8404-75a5f13bd73b" width="100%" alt="Sindbad marketplace, recommended products grid" /></a><br/>
+<br/>
+<b>Sindbad</b><br/>
+<sub>Bilingual B2B marketplace: FastAPI, Postgres, admin dashboard, and a hybrid recommender that falls back to popularity for new buyers.</sub><br/>
+<br/>
+<a href="https://sindbad.onrender.com">▶ Live demo</a><br/>
+<sub><code>HitRate@10 0.758</code> vs 0.205 popularity</sub>
 </td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/mahmoudabdalhamid10-alt/plant-doctor">Plant Doctor</a></b> &nbsp;<sub>·&nbsp;<a href="https://mahmoudabdalhamid10-alt.github.io/plant-doctor/">live</a></sub><br/>
-<sub>Leaf photo to disease and treatment advice in Arabic. The model runs in the browser (ONNX), so photos never leave the device.</sub><br/>
-<code>97.9%</code> <sub>PlantVillage test split, and 15.7% on real field photos</sub>
+<td width="33%" valign="top">
+<a href="https://mahmoudabdalhamid10-alt.github.io/plant-doctor/"><img src="https://github.com/user-attachments/assets/88e5a262-3729-417e-bf74-42f90582ebf5" width="100%" alt="Plant Doctor, leaf photo diagnosed as early blight with 91.7% confidence" /></a><br/>
+<br/>
+<b>Plant Doctor</b><br/>
+<sub>Leaf photo in, Arabic diagnosis and treatment advice out. The ONNX model runs in the browser, so photos never leave the device.</sub><br/>
+<br/>
+<a href="https://mahmoudabdalhamid10-alt.github.io/plant-doctor/">▶ Live demo</a><br/>
+<sub><code>97.9%</code> PlantVillage test split, 15.7% on real field photos</sub>
 </td>
-</tr>
-<tr>
-<td valign="top">
-<b>Masreyyat</b><br/>
-<sub>Egyptian Arabic sentiment baseline: character n-gram TF-IDF and logistic regression, stress-tested on Egyptian-dialect tweets.</sub><br/>
-<code>94.4%</code> <sub>in-domain, 54.0% on Egyptian tweets. The gap is the point.</sub>
-</td>
-<td valign="top">
-<b>Egypt Open Data API</b> &nbsp;<sub>·&nbsp;<a href="https://egypt-open-data-api.onrender.com/">live</a></sub><br/>
+<td width="33%" valign="top">
+<a href="https://egypt-open-data-api.onrender.com/"><img src="https://github.com/user-attachments/assets/1808d642-7af1-4390-90b1-770c708cc725" width="100%" alt="Egypt Open Data API landing page with live fuel price and exchange rate cards" /></a><br/>
+<br/>
+<b>Egypt Open Data API</b><br/>
 <sub>JSON API for official fuel prices, EGP reference rates and World Bank series. Every response names its source and licence.</sub><br/>
-<code>FastAPI</code> <sub>OpenAPI docs at /docs, live on Render</sub>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<b>telco-churn-pipeline</b><br/>
-<sub>Churn prediction on IBM Telco data: leakage-safe sklearn pipeline, calibrated probabilities, cost-based threshold, test set used once.</sub><br/>
-<code>ROC-AUC 0.849</code> <sub>held-out test set</sub>
-</td>
-<td valign="top">
-<b>timeseries-benchmark</b><br/>
-<sub>Time-series classification and clustering on five UCR datasets: Euclidean vs DTW 1-NN vs a ROCKET-style classifier written from scratch.</sub><br/>
-<code>reproducible</code> <sub>tests and raw result tables in the repo</sub>
+<br/>
+<a href="https://egypt-open-data-api.onrender.com/">▶ Live demo</a><br/>
+<sub><code>FastAPI</code> OpenAPI docs at /docs</sub>
 </td>
 </tr>
 </table>
+
+## More work
+
+| Project | What it does | Result |
+| --- | --- | --- |
+| **Masreyyat** | Egyptian Arabic sentiment baseline: character n-gram TF-IDF plus logistic regression, stress-tested on Egyptian-dialect tweets. | `94.4%` in-domain, `54.0%` on Egyptian tweets. The gap is the point. |
+| **telco-churn-pipeline** | Churn prediction on IBM Telco data: leakage-safe sklearn pipeline, calibrated probabilities, cost-based threshold, test set used once. | `ROC-AUC 0.849` held-out |
+| **timeseries-benchmark** | Time-series classification and clustering on five UCR datasets: Euclidean vs DTW 1-NN vs a ROCKET-style classifier written from scratch. | Reproducible tests and raw result tables in the repo |
 
 ## Open source
 
 - **<a href="https://github.com/scikit-learn-contrib/category_encoders/pull/574">category_encoders #574</a>** (merged): fixed `RankHotEncoder` failing on empty (zero-row) input. Closes #573.
 - **<a href="https://github.com/tslearn-team/tslearn/pull/840">tslearn #840</a>** (open): adds a Sakoe-Chiba band, measured from the match start, to subsequence DTW (#337). Tested against a brute-force reference.
 - **<a href="https://github.com/tslearn-team/tslearn/pull/835">tslearn #835</a>** (closed): feature-size checks in the cross-distance functions. The maintainer merged an equivalent change in #838 and wrote that it reuses most of this work.
+
+## About
+
+```bash
+mahmoud@github:~$ cat about.txt
+
+name    : "Mahmoud Abdel Hamid"
+role    : "AI & Data Science student"
+focus   : "Machine learning, Arabic NLP, recommender systems"
+stack   : "Python, scikit-learn, FastAPI, Postgres, JavaScript"
+habit   : "Publish the weak numbers next to the good ones."
+
+mission:
+  Turn raw data into working ML products, with results I can defend.
+
+mahmoud@github:~$ _
+```
 
 ## Stack
 
@@ -95,4 +90,4 @@ mahmoud@github:~$ _
 
 <p align="center"><sub>Language mix reflects public repository code size, not proficiency.</sub></p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=mahmoudabdalhamid10-alt&amp;style=for-the-badge&amp;color=0b1220&amp;label=PROFILE+VIEWS" alt="Profile views" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=mahmoudabdalhamid10-alt&amp;style=for-the-badge&color=0b1220&amp;label=PROFILE+VIEWS" alt="Profile views" /></p>
