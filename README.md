@@ -13,8 +13,6 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://sindbad.onrender.com"><img src="https://github.com/user-attachments/assets/34f98a32-a0f1-41d7-8404-75a5f13bd73b" width="100%" alt="Sindbad marketplace, recommended products grid" /></a><br/>
-<br/>
 <b>Sindbad</b><br/>
 <sub>Bilingual B2B marketplace: FastAPI, Postgres, admin dashboard, and a hybrid recommender that falls back to popularity for new buyers.</sub><br/>
 <br/>
@@ -22,8 +20,6 @@
 <sub><code>HitRate@10 0.758</code> vs 0.205 popularity</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://mahmoudabdalhamid10-alt.github.io/plant-doctor/"><img src="https://github.com/user-attachments/assets/88e5a262-3729-417e-bf74-42f90582ebf5" width="100%" alt="Plant Doctor, leaf photo diagnosed as early blight with 91.7% confidence" /></a><br/>
-<br/>
 <b>Plant Doctor</b><br/>
 <sub>Leaf photo in, Arabic diagnosis and treatment advice out. The ONNX model runs in the browser, so photos never leave the device.</sub><br/>
 <br/>
@@ -31,8 +27,6 @@
 <sub><code>97.9%</code> PlantVillage test split, 15.7% on real field photos</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://egypt-open-data-api.onrender.com/"><img src="https://github.com/user-attachments/assets/1808d642-7af1-4390-90b1-770c708cc725" width="100%" alt="Egypt Open Data API landing page with live fuel price and exchange rate cards" /></a><br/>
-<br/>
 <b>Egypt Open Data API</b><br/>
 <sub>JSON API for official fuel prices, EGP reference rates and World Bank series. Every response names its source and licence.</sub><br/>
 <br/>
