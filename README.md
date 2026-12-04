@@ -7,6 +7,29 @@
 
 <p align="center"><picture><img src="https://github.com/user-attachments/assets/d75c40d7-e70c-4c5e-9e8f-ec48d5238dff" alt="Turning raw data into working ML products." width="700" /></picture></p>
 
+<h2>About me</h2>
+
+```bash
+mahmoud@github:~$ cat about.txt
+
+name         : "Mahmoud Abdel Hamid"
+role         : "AI & Data Science student"
+country      : "Egypt"
+focus        : "Machine learning, Arabic NLP, recommender systems"
+shipped      : "Sindbad, Plant Doctor, Masreyyat, Egypt Open Data API"
+open-source  : "category_encoders #574 (merged), tslearn #840 (open)"
+stack        : "Python, scikit-learn, FastAPI, Postgres, JavaScript"
+habit        : "Publish the weak numbers next to the good ones."
+
+mission:
+  Turn raw data into working ML products, with results I can defend.
+
+mahmoud@github:~$ ls projects/
+sindbad/  plant-doctor/  masreyyat/  egypt-open-data-api/  telco-churn-pipeline/  timeseries-benchmark/
+
+mahmoud@github:~$ _
+```
+
 <p align="center">
 <img src="https://img.shields.io/badge/Python-0b1220?style=for-the-badge&logo=python&logoColor=67e8f9" alt="Python" />
 <img src="https://img.shields.io/badge/pandas-0b1220?style=for-the-badge&logo=pandas&logoColor=67e8f9" alt="pandas" />
