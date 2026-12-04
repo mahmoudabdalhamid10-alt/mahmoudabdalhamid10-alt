@@ -21,10 +21,10 @@
 </td>
 <td width="33%" valign="top">
 <b>Plant Doctor</b><br/>
-<sub>Leaf photo in, Arabic diagnosis and treatment advice out. The ONNX model runs in the browser, so photos never leave the device.</sub><br/>
+<sub>Leaf photo in, Arabic diagnosis out. The ONNX model runs in the browser, so photos never leave the device.</sub><br/>
 <br/>
 <a href="https://mahmoudabdalhamid10-alt.github.io/plant-doctor/">▶ Live demo</a><br/>
-<sub><code>97.9%</code> PlantVillage test split, 15.7% on real field photos</sub>
+<sub><code>97.9%</code> test split, 15.7% field photos</sub>
 </td>
 <td width="33%" valign="top">
 <b>Egypt Open Data API</b><br/>
