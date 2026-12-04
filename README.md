@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/a0b89349-faa1-4f2f-a27d-cd79d54a7d84" width="100%" />
+<img src="https://github.com/user-attachments/assets/8dbbc5fd-cd53-42d3-8b97-793e216df547" width="100%" />
 
 **AI & Data Science student, Egypt.** I build machine learning that ships, and I publish the weak numbers next to the good ones.
 
@@ -89,8 +89,8 @@ mahmoud@github:~$ _
 ## Numbers
 
 <p align="center">
-<img src="https://github-stats-extended.vercel.app/api?username=mahmoudabdalhamid10-alt&show_icons=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=67e8f9&icon_color=a78bfa&text_color=dbeafe&border_radius=14&disable_animations=true&hide=stars%2Cprs%2Cissues%2Ccontribs&custom_title=Code+in+motion" alt="Public commit activity" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=mahmoudabdalhamid10-alt&layout=compact&hide_border=true&bg_color=0d1117&title_color=67e8f9&text_color=dbeafe&langs_count=6&border_radius=14&disable_animations=true" alt="Languages by public repository code size, not proficiency" />
+<img src="https://github-stats-extended.vercel.app/api?username=mahmoudabdalhamid10-alt&show_icons=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=fb923c&icon_color=f97316&text_color=f3e0cf&border_radius=14&disable_animations=true&hide=stars%2Cprs%2Cissues%2Ccontribs&custom_title=Code+in+motion" alt="Public commit activity" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=mahmoudabdalhamid10-alt&layout=compact&hide_border=true&bg_color=0d1117&title_color=fb923c&text_color=f3e0cf&langs_count=6&border_radius=14&disable_animations=true" alt="Languages by public repository code size, not proficiency" />
 </p>
 
 <p align="center"><sub>Language mix reflects public repository code size, not proficiency.</sub></p>
