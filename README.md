@@ -1,11 +1,11 @@
-<img src="https://github.com/user-attachments/assets/a990f5d0-4228-483b-8980-755cd336b97b" width="100%" alt="Mahmoud Abdel Hamid — AI and Data Science student, Egypt" />
+<img src="https://github.com/user-attachments/assets/ad2afae7-c881-4458-b9b7-17a5bfda56e3" width="100%" alt="Mahmoud Abdel Hamid — AI and Data Science student, Egypt" />
 
 **AI & Data Science student, Egypt.** I build ML that runs outside the notebook, and I publish the weak numbers next to the good ones.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/mahmoud-abdel-hamid-513363406/"><img src="https://img.shields.io/badge/LinkedIn-1c1410?style=for-the-badge&logo=linkedin&logoColor=fb923c" alt="LinkedIn" /></a>
-  <a href="mailto:mahmoudabdalhamid10@gmail.com"><img src="https://img.shields.io/badge/Email-1c1410?style=for-the-badge&logo=gmail&logoColor=fb923c" alt="Email" /></a>
-  <a href="https://github.com/mahmoudabdalhamid10-alt"><img src="https://img.shields.io/badge/GitHub-1c1410?style=for-the-badge&logo=github&logoColor=fb923c" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/mahmoud-abdel-hamid-513363406/"><img src="https://img.shields.io/badge/LinkedIn-0b1512?style=for-the-badge&logo=linkedin&logoColor=34d399" alt="LinkedIn" /></a>
+  <a href="mailto:mahmoudabdalhamid10@gmail.com"><img src="https://img.shields.io/badge/Email-0b1512?style=for-the-badge&logo=gmail&logoColor=34d399" alt="Email" /></a>
+  <a href="https://github.com/mahmoudabdalhamid10-alt"><img src="https://img.shields.io/badge/GitHub-0b1512?style=for-the-badge&logo=github&logoColor=34d399" alt="GitHub" /></a>
 </p>
 
 ## Selected work
@@ -70,18 +70,18 @@ mahmoud@github:~$ _
 ## Stack
 
 <p align="left">
-<img src="https://img.shields.io/badge/Python-1c1410?style=for-the-badge&logo=python&logoColor=fb923c" alt="Python" /> <img src="https://img.shields.io/badge/pandas-1c1410?style=for-the-badge&logo=pandas&logoColor=fb923c" alt="pandas" /> <img src="https://img.shields.io/badge/NumPy-1c1410?style=for-the-badge&logo=numpy&logoColor=fb923c" alt="NumPy" /> <img src="https://img.shields.io/badge/scikit--learn-1c1410?style=for-the-badge&logo=scikitlearn&logoColor=fb923c" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Python-0b1512?style=for-the-badge&logo=python&logoColor=34d399" alt="Python" /> <img src="https://img.shields.io/badge/pandas-0b1512?style=for-the-badge&logo=pandas&logoColor=34d399" alt="pandas" /> <img src="https://img.shields.io/badge/NumPy-0b1512?style=for-the-badge&logo=numpy&logoColor=34d399" alt="NumPy" /> <img src="https://img.shields.io/badge/scikit--learn-0b1512?style=for-the-badge&logo=scikitlearn&logoColor=34d399" alt="scikit-learn" />
 <br/>
-<img src="https://img.shields.io/badge/FastAPI-1c1410?style=for-the-badge&logo=fastapi&logoColor=fb923c" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLite-1c1410?style=for-the-badge&logo=sqlite&logoColor=fb923c" alt="SQLite" /> <img src="https://img.shields.io/badge/Streamlit-1c1410?style=for-the-badge&logo=streamlit&logoColor=fb923c" alt="Streamlit" /> <img src="https://img.shields.io/badge/JavaScript-1c1410?style=for-the-badge&logo=javascript&logoColor=fb923c" alt="JavaScript" />
+<img src="https://img.shields.io/badge/FastAPI-0b1512?style=for-the-badge&logo=fastapi&logoColor=34d399" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLite-0b1512?style=for-the-badge&logo=sqlite&logoColor=34d399" alt="SQLite" /> <img src="https://img.shields.io/badge/Streamlit-0b1512?style=for-the-badge&logo=streamlit&logoColor=34d399" alt="Streamlit" /> <img src="https://img.shields.io/badge/JavaScript-0b1512?style=for-the-badge&logo=javascript&logoColor=34d399" alt="JavaScript" />
 </p>
 
 ## Numbers
 
 <p align="center">
-<img src="https://github-stats-extended.vercel.app/api?username=mahmoudabdalhamid10-alt&show_icons=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=fb923c&icon_color=f97316&text_color=f3e0cf&border_radius=14&disable_animations=true&hide=stars%2Cprs%2Cissues%2Ccontribs&custom_title=Code+in+motion" alt="Public commit activity" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=mahmoudabdalhamid10-alt&layout=compact&hide_border=true&bg_color=0d1117&title_color=fb923c&text_color=f3e0cf&langs_count=6&border_radius=14&disable_animations=true" alt="Languages by public repository code size, not proficiency" />
+<img src="https://github-stats-extended.vercel.app/api?username=mahmoudabdalhamid10-alt&show_icons=true&hide_rank=true&hide_border=true&bg_color=0b1512&title_color=34d399&icon_color=10b981&text_color=d6e4df&border_radius=14&disable_animations=true&hide=stars%2Cprs%2Cissues%2Ccontribs&custom_title=Code+in+motion" alt="Public commit activity" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=mahmoudabdalhamid10-alt&layout=compact&hide_border=true&bg_color=0b1512&title_color=34d399&text_color=d6e4df&langs_count=6&border_radius=14&disable_animations=true" alt="Languages by public repository code size, not proficiency" />
 </p>
 
 <p align="center"><sub>Language mix reflects public repository code size, not proficiency.</sub></p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=mahmoudabdalhamid10-alt&amp;style=for-the-badge&color=0b1220&amp;label=PROFILE+VIEWS" alt="Profile views" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=mahmoudabdalhamid10-alt&amp;style=for-the-badge&color=0b1512&amp;label=PROFILE+VIEWS" alt="Profile views" /></p>
